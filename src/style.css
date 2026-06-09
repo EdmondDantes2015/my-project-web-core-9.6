@@ -1,0 +1,293 @@
+@font-face {
+  font-family: "TTLakes";
+  src: url("../fonts/TTLakes-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TTLakes";
+  src: url("../fonts/TTLakes-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TTLakes";
+  src: url("../fonts/TTLakes-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TTLakes";
+  src: url("../fonts/TTLakes-Thin.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: "TTLakes", sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-bottom: 1px solid #D9FFF5;
+}
+
+.left {
+  display: flex;
+  padding: 1px;
+  gap: 20px;
+}
+
+.right {
+  display: none;
+  gap: 10px;
+}
+
+.block {
+  display: flex;
+  gap: 10px;
+  padding-left: 16px;
+  margin-left: 16px;
+  border-left: 2px solid #ddd;
+}
+
+.pc-icons {
+  display: none;
+}
+
+main {
+  background-color: #f8f8f8;
+}
+
+h1 {
+  border-left: 3px solid mediumaquamarine;
+  padding-left: 10px;
+}
+
+h2 {
+  font-size: 16px;
+  padding-top: 20px;
+  padding-left: 10px;
+  color: #7E7E82;
+  background: linear-gradient(to right, #f8f8f8, #ffffff);
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+}
+
+.menu li {
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.menu li:hover {
+  border-color: #b8ffec;
+  background-color: white;
+}
+
+.read {
+  display: flex;
+  margin: 10px;
+}
+
+.content1 {
+  display: flex;
+}
+
+.content2 {
+  display: none;
+}
+
+.swiper-slide.brand {
+  border: 2px solid #eaeaea;
+  border-radius: 8px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 240px !important;
+  max-height: 72px;
+}
+
+.brand-card {
+  border: 2px solid #eaeaea;
+  border-radius: 8px;
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 20px;
+  max-width: 240px;
+  height: 72px;
+  justify-content: space-between;
+}
+
+.brand img:first-child {
+  max-width: 120px;
+  max-height: 40px;
+}
+
+.show {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  body {
+    max-width: 768px;
+  }
+
+  .right {
+    display: block;
+    gap: 10px;
+    padding-left: 300px;
+  }
+
+  .content2 {
+    display: block;
+    
+  }
+
+  .all{
+    display: flex;
+    gap: 10px;
+  }
+
+  .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .swiper-slide {
+    width: 100% !important;
+  }
+
+  .swiper {
+    padding: 20px;
+  }
+
+  .swiper-pagination {
+    display: none;
+  }
+
+  .extra {
+    display: none !important;
+  }
+
+  .swiper.expanded .extra,
+  .swiper.expanded .extra-lg {
+    display: flex !important;
+  }
+
+  .hide {
+    display: none;
+  }
+
+  .show {
+    display: flex;
+    padding: 0 20px 20px;
+  }
+}
+
+
+@media (min-width: 1120px) {
+
+body{
+  max-width: 1120px;
+}
+
+  .header {
+    display: none;
+  }
+
+.subtitle{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+  .pc-icons{
+    display: flex;
+    gap: 20px;
+  }
+
+  .support{
+    display: flex;
+    align-items: center;
+  }
+
+  .support img{
+    margin-left: 10px;
+  }
+
+  .swiper-wrapper {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .extra {
+    display: flex !important;
+  }
+
+  .extra-lg {
+    display: none !important;
+  }
+
+  .swiper.expanded .extra-lg {
+    display: flex !important;
+  }
+}
+
+.toggle {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.hide {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}

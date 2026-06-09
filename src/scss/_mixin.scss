@@ -1,0 +1,20 @@
+@use "variables" as *;
+@use "sass:color";
+
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin brand-style {
+ border: 2px solid #eaeaea;
+  border-radius: 8px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-height: 72px;
+  
+}
