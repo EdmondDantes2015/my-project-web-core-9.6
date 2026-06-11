@@ -3,10 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
     <title>Document</title>
   </head>
   <body>
-    <header class="header">
+    <header class="head">
       <div class="left">
         <img src="./img/burger.svg" />
         <img src="./img/Group.svg" />
@@ -21,6 +22,7 @@
         <img src="./img/checkstatus.svg" />
       </div>
     </header>
+
     <aside class="aside">
       <nav class="navigation">
         <a href="#">Ремонт техники</a>
@@ -34,22 +36,22 @@
       </nav>
       <div class="content">
         <div class="title">
-          <img src="call.svg" />
-          <img src="chat.svg" />
-          <img src="profile.svg" />
+          <img src="./img/call.svg" />
+          <img src="./img/chat.svg" />
+          <img src="./img/profile.svg" />
         </div>
         <div class="mail">mail@cps.com</div>
         <div class="phone"><strong>8 800 890 8900</strong></div>
       </div>
-    </main>
-    <footer>
-      <strong>
-        <div class="div">RU</div>
-        <div class="div">EN</div>
-        <div class="div">CH</div>
-      </strong>
-    </footer>
+      <footer>
+        <strong>
+          <span class="div">RU</span>
+          <span class="div">EN</span>
+          <span class="div">CH</span>
+        </strong>
+      </footer>
     </aside>
+
     <main class="container">
       <div class="subtitle">
         <h1>Услуги и сервисы</h1>
@@ -93,7 +95,7 @@
           </div>
         </div>
         <div class="picture">
-          <img src="./img/Picture Copy.svg" />
+          <img src="./img/Picture-Copy.svg" />
         </div>
       </div>
 
@@ -180,53 +182,68 @@
         </div>
       </section>
 
-    <section class="services-section">
+      <section class="services-section">
         <div class="services">
           <h2>Цены на услуги</h2>
           <div class="service-card">
             <div class="service-info">
               <p class="service-name">Диагностика</p>
               <p class="service-price">Бесплатно</p>
+              <p class="service-time">30 мин</p>
+              <button class="service-button">Заказать</button>
             </div>
             <div class="service-info">
               <p class="service-name">Замена дисплея</p>
               <p class="service-price">1000руб.</p>
+              <p class="service-time">30 мин</p>
+              <button class="service-button">Заказать</button>
             </div>
             <div class="service-info">
               <p class="service-name">Замена полифонического динамика</p>
               <p class="service-price">1000 руб.</p>
+              <p class="service-time">30 мин</p>
+              <button class="service-button">Заказать</button>
             </div>
             <div class="service-info">
               <p class="service-name">Тестирование с выдачей технического заключения</p>
               <p class="service-price">1000 руб.</p>
+              <p class="service-time">30 мин</p>
+              <button class="service-button">Заказать</button>
             </div>
             <div class="service-info">
               <p class="service-name">Замена программного обеспечения</p>
               <p class="service-price">1000 руб.</p>
+              <p class="service-time">30 мин</p>
+              <button class="service-button">Заказать</button>
             </div>
           </div>
         </div>
       </section>
-<div class="offer">
-  <div class="offer-text">
-    
-    <p>Все цены указаны с учетом НДС. Стоимость ремонта указана на единичную услугу.
-      Для получения коммерческого предложения на постоянное обслуживание оставьте заявку.
-    </p>
-</div> 
-    <div class="show3">
-      <button class="offer-toggle">Получить коммерческое предложение<img src="./img/more.svg" /></button>
-    </div>
+      <div class="offer">
+        <div class="offer-text">
+          <p
+            >Все цены указаны с учетом НДС. Стоимость ремонта указана на
+            единичную услугу. Для получения коммерческого предложения на
+            постоянное обслуживание оставьте заявку.
+          </p>
+        </div>
+        <div class="show3">
+          <button class="offer-toggle"
+            >Получить коммерческое предложение<img src="./img/more.svg"
+          /></button>
+        </div>
+      </div>
     </main>
     <footer class="footer">
       <div class="footer-left">
-        <p>© 2019 CPS
-          Разработано командой Apesong
-        </p>
+        <p>© 2019 CPS Разработано командой Apesong </p>
         <p>Политика конфиденциальности</p>
-        <p>Информация, размещённая на данной странице, не является публичной офертой</p>
+        <p
+          >Информация, размещённая на данной странице, не является публичной
+          офертой</p
+        >
       </div>
-      </footer>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
